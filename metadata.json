@@ -1,0 +1,7 @@
+{
+  "name": "VisionIQ",
+  "description": "An intelligent multimodal assistant that helps you understand the world through your camera. Upload or capture an image to identify objects, text, and scenes, and get useful insights and actions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
